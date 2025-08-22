@@ -16,6 +16,7 @@ async
 attotokens
 backend
 backends
+blockchain
 bytecode
 BCS
 BFT
